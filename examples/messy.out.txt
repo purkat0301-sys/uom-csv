@@ -1,0 +1,4 @@
+5 row(s), 3 known UOM(s): 3 error(s)
+  WIDGET-C: error: unknown-uom: row 4: 'furlong' is not in the alias list
+  WIDGET-D: error: empty-uom: row 5: UOM is empty
+  WIDGET-A: error: mixed-uom: several canonical UOMs on this SKU: EA, KG
